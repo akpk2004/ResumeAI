@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+
 # ResumeAI — Streamlit + FastAPI + Groq
 
 A dark-themed AI resume parser and recruiter chatbot.
@@ -153,6 +154,7 @@ Streamlit will print the local URL, normally http://localhost:8501.
 6. Test `https://YOUR-BACKEND.onrender.com/health`.
 
 The backend service uses:
+
 - Root directory: `backend`
 - Build command: `pip install -r requirements.txt`
 - Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
@@ -179,20 +181,25 @@ The frontend reads `BACKEND_URL` from Streamlit secrets. For local development, 
 ## 5. API reference
 
 ### `GET /`
+
 Checks that the API is responding.
 
 ### `GET /health`
+
 Returns service health and whether a Groq key is configured.
 
 ### `POST /resumes`
+
 Multipart form upload. Form field name: `file`.
 
 Returns a unique `session_id` and parsed resume data.
 
 ### `GET /resumes/{session_id}`
+
 Returns the parsed resume associated with the session.
 
 ### `POST /chat`
+
 JSON body:
 
 ```json
@@ -203,6 +210,7 @@ JSON body:
 ```
 
 ### `DELETE /resumes/{session_id}`
+
 Deletes the in-memory session.
 
 ## Important limitations before production
@@ -214,8 +222,4 @@ Deletes the in-memory session.
 - **LLM accuracy:** JSON mode and Pydantic validation improve structure, but do not guarantee factual extraction. Review parsed information before making hiring decisions.
 - **Privacy:** Resumes contain personal information. Obtain permission before processing them, avoid logging resume contents, and establish retention/deletion policies. Review Groq's current data-handling terms before using real candidate data.
 - **API protection:** This starter project does not implement user authentication, rate limiting, or per-user authorization. Add these before exposing it to the public.
-- **Cold starts:** Free hosting tiers may sleep when idle. The first request after inactivity may take longer.
-=======
-# ResumeAI
-Chatbot that extract meaningful insights from your resume by parsing it and letting the recruiter know more about the candidate.
->>>>>>> b0f9a8516dcc81e15fea87b6b468ff056cd92fee
+- # **Cold starts:** Free hosting tiers may sleep when idle. The first request after inactivity may take longer.
