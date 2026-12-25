@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResumeAI — Streamlit + FastAPI + Groq
 
 A dark-themed AI resume parser and recruiter chatbot.
@@ -214,3 +215,7 @@ Deletes the in-memory session.
 - **Privacy:** Resumes contain personal information. Obtain permission before processing them, avoid logging resume contents, and establish retention/deletion policies. Review Groq's current data-handling terms before using real candidate data.
 - **API protection:** This starter project does not implement user authentication, rate limiting, or per-user authorization. Add these before exposing it to the public.
 - **Cold starts:** Free hosting tiers may sleep when idle. The first request after inactivity may take longer.
+=======
+# ResumeAI
+Chatbot that extract meaningful insights from your resume by parsing it and letting the recruiter know more about the candidate.
+>>>>>>> b0f9a8516dcc81e15fea87b6b468ff056cd92fee
