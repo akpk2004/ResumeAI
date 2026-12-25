@@ -27,7 +27,7 @@ from groq import Groq
 from pydantic import BaseModel, Field, ValidationError
 from pypdf import PdfReader
 
-# Load local environment variables from backend/.env when running locally.
+# Load local environment variables from .env when running locally.
 load_dotenv()
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
